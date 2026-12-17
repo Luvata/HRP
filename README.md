@@ -3,13 +3,13 @@
 Simulation clips that go with the Heuristic Residual Policy slides (Beamer version 4, December 2026).
 Browse them on the GitHub Pages site for this repository: https://luvata.github.io/HRP/
 
-The main page is a short scrolling story: eight findings, one per screen, each with its result and one clip. The full set is on a second page, https://luvata.github.io/HRP/all.html, which follows the order of the talk. Each block there names the slide it supports, restates the point with its numbers, and shows the clips behind it. A gold frame marks steps where the program replaces the policy's commands, a purple frame marks the handwritten Retry baseline, and a dashed frame marks steps where the stuck-joint program changes the low-level controller.
+The main page is a short scrolling story: eight findings, one per screen, each with its result and a set of clips. Press the down arrow, Page Down or Space for the next finding, and the left and right arrows for other clips of the same finding. The full set is on a second page, https://luvata.github.io/HRP/all.html, which follows the order of the talk. Each block there names the slide it supports, restates the point with its numbers, and shows the clips behind it. A gold frame marks steps where the program replaces the policy's commands, a purple frame marks the handwritten Retry baseline, and a dashed frame marks steps where the stuck-joint program changes the low-level controller.
 
 | Part of the talk | Slides | Clips in `videos/` |
 |---|---|---|
 | Before the rebuild: the November rule | 4, B2 | `problem_*`, `fail_stall_*`, `best_1p6_*`, `phase1_*` (18 earlier clips) |
 | 1. Friction change | 7–10 | `plate`; held-out rescues `fr-125-*`, `fr-130-*`; beyond the tuned range `fr-140-*`, `fr-150-*`, `fr-160-*` |
-| 2. Object displacement | 11–14, B6 | `cup`, `s2-cand-object`, `s2-cand-long`; held-out rescues `dr-cosmos-*`, `dr-oft-*`, `dr-pi05-*`; `s2-cross`, `s2-oft`, `s2-pi`, `s2-pi-loss`, `bowl`, `d10-slide`, `s3-d10-false` |
+| 2. Object displacement | 11–14, B6 | `cup`, `s2-cand-object`, `s2-cand-long`; held-out rescues `dr-cosmos-*`, `dr-oft-*`, `dr-pi05-*`; one case on three policies `tr-cross`, `s2-cross`, `s2-oft`, `s2-pi`, `s2-pi-loss`, `bowl`, `d10-slide`, `s3-d10-false` |
 | 3. Stuck joint | 15–20, B7 | `joint1`; L2 rescues `jt-*`; commands against the controller `jt4-*`; `joint2` |
 
 Each part has a group of held-out test cases where the program turns a native failure into a success. The friction clips are reruns of test starts with cameras on; the stuck-joint clips replay the logged actions; the displacement clips use the frames recorded in the test runs.
