@@ -3,7 +3,7 @@
 Simulation clips that go with the Heuristic Residual Policy slides (Beamer version 4, December 2026).
 Browse them on the GitHub Pages site for this repository: https://luvata.github.io/HRP/
 
-The page follows the order of the talk. Each block names the slide it supports, restates the point with its numbers, and shows the clips behind it. A gold frame marks steps where the program replaces the policy's commands, a purple frame marks the handwritten Retry baseline, and a dashed frame marks steps where the stuck-joint program changes the low-level controller.
+The main page is a short scrolling story: eight findings, one per screen, each with its result and one clip. The full set is on a second page, https://luvata.github.io/HRP/all.html, which follows the order of the talk. Each block there names the slide it supports, restates the point with its numbers, and shows the clips behind it. A gold frame marks steps where the program replaces the policy's commands, a purple frame marks the handwritten Retry baseline, and a dashed frame marks steps where the stuck-joint program changes the low-level controller.
 
 | Part of the talk | Slides | Clips in `videos/` |
 |---|---|---|
