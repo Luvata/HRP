@@ -1,4 +1,17 @@
-# Heuristic Residual Policy — videos
+# Heuristic Residual Policy — talk videos
 
-Simulation videos (LIBERO push-plate task under hidden friction changes) supporting the project slides.
-Browse them at the GitHub Pages site for this repository; each file is in `videos/`.
+Simulation clips that go with the Heuristic Residual Policy slides (Beamer version 4, December 2026).
+Browse them on the GitHub Pages site for this repository: https://luvata.github.io/HRP/
+
+The page follows the order of the talk. Each block names the slide it supports, restates the point with its numbers, and shows the clips behind it. A gold frame marks steps where the program replaces the policy's commands, a purple frame marks the handwritten Retry baseline, and a dashed frame marks steps where the stuck-joint program changes the low-level controller.
+
+| Part of the talk | Slides | Clips in `videos/` |
+|---|---|---|
+| Before the rebuild: the November rule | 4, B2 | `problem_*`, `fail_stall_*`, `best_1p6_*`, `phase1_*` (18 earlier clips) |
+| 1. Friction change | 7–10 | `plate` |
+| 2. Object displacement | 11–14, B6 | `cup`, `s2-cand-object`, `s2-cand-long`, `s2-cross`, `s2-oft`, `s2-pi`, `s2-pi-loss`, `bowl`, `d10-slide`, `s3-d10-false` |
+| 3. Stuck joint | 15–20, B7 | `joint1`, `joint2` |
+
+`posters/` holds the first-frame image for each new clip. Friction levels in the November clips are not comparable with the current setting.
+
+Simulations ran on the MGHPCC AI Computing Resource (AICR) and the Northeastern Explorer cluster.
