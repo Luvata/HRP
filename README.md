@@ -8,10 +8,12 @@ The page follows the order of the talk. Each block names the slide it supports, 
 | Part of the talk | Slides | Clips in `videos/` |
 |---|---|---|
 | Before the rebuild: the November rule | 4, B2 | `problem_*`, `fail_stall_*`, `best_1p6_*`, `phase1_*` (18 earlier clips) |
-| 1. Friction change | 7–10 | `plate` |
-| 2. Object displacement | 11–14, B6 | `cup`, `s2-cand-object`, `s2-cand-long`, `s2-cross`, `s2-oft`, `s2-pi`, `s2-pi-loss`, `bowl`, `d10-slide`, `s3-d10-false` |
-| 3. Stuck joint | 15–20, B7 | `joint1`, `joint2` |
+| 1. Friction change | 7–10 | `plate`; held-out rescues `fr-125-*`, `fr-130-*`; beyond the tuned range `fr-140-*`, `fr-150-*`, `fr-160-*` |
+| 2. Object displacement | 11–14, B6 | `cup`, `s2-cand-object`, `s2-cand-long`; held-out rescues `dr-cosmos-*`, `dr-oft-*`, `dr-pi05-*`; `s2-cross`, `s2-oft`, `s2-pi`, `s2-pi-loss`, `bowl`, `d10-slide`, `s3-d10-false` |
+| 3. Stuck joint | 15–20, B7 | `joint1`; L2 rescues `jt-*`; commands against the controller `jt4-*`; `joint2` |
 
-`posters/` holds the first-frame image for each new clip. Friction levels in the November clips are not comparable with the current setting.
+Each part has a group of held-out test cases where the program turns a native failure into a success. The friction clips are reruns of test starts with cameras on; the stuck-joint clips replay the logged actions; the displacement clips use the frames recorded in the test runs.
+
+`posters/` holds a still image for each player clip. Friction levels in the November clips are not comparable with the current setting.
 
 Simulations ran on the MGHPCC AI Computing Resource (AICR) and the Northeastern Explorer cluster.
